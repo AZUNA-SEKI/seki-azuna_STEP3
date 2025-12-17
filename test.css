@@ -1,6 +1,8 @@
 /*全体の設定*/
 body{
     margin: 0;
+    padding: 0;
+    line-height: 1.6;
     font-family: sans-serif;
     background-color: #fdf5e6; /*全体の背景*/
 }
@@ -9,8 +11,9 @@ body{
 header{
     background-color: #6F4E37;
     color: white;
-    width: 100%;
+    width: 1300px;
     height: 80px;
+    margin: 0 auto;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -19,7 +22,8 @@ header{
 /*横並びにする*/
 .container{
     display: flex;
-    width: 100%;
+    width: 1300px;
+    margin: 0 auto;
 }
 
 /*サイドバー：ストロベリー*/
@@ -43,8 +47,9 @@ main{
 /*フッター：ココアブラウン*/
 footer{
     background-color: #6F4E37;
-    width: 100%;
-    height: 50px;
+    width: 1300px;
+    height: 80px;
+    margin: 0 auto;
 }
 
 /*テーブルの枠線（4px）*/
