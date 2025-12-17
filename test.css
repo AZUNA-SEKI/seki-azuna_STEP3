@@ -1,0 +1,83 @@
+/*全体の設定*/
+body{
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #fdf5e6; /*全体の背景*/
+}
+
+/*ヘッダー：ココアブラウン*/
+header{
+    background-color: #6F4E37;
+    color: white;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*横並びにする*/
+.container{
+    display: flex;
+    width: 100%;
+}
+
+/*サイドバー：ストロベリー*/
+aside{
+    background-color: #FFC0CB;
+    width: 200px; /*幅を指定*/
+    min-height: 500px; /*高さを指定*/
+    padding: 20px;
+}
+
+/*メイン：ピンクベージュ*/
+main{
+    background-color: #FFF0F5;
+    flex: 1; /*残りの幅をすべて使う*/
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /*テーブルを真ん中にする*/
+}
+
+/*フッター：ココアブラウン*/
+footer{
+    background-color: #6F4E37;
+    width: 100%;
+    height: 50px;
+}
+
+/*テーブルの枠線（4px）*/
+table{
+    border: 4px solid #6F4E37;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th,td{
+    border: 1px solid #6F4E37;
+    padding: 10px;
+}
+
+/*送信ボタンを右に寄せる*/
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+/*送信ボタンの見た目を整える*/
+input[type="submit"]{
+    background-color: #6F4E37;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+/*マウスを乗せたときに色を変える*/
+input[type="submit"]:hover{
+    background-color: #8B5E3C;
+}
